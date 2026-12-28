@@ -275,6 +275,7 @@ If you're building on EVM and need a custom integration, a security review, a be
 - [Tevm](https://github.com/evmts/tevm-monorepo) — In-browser EVM execution for tests and forks.
 - [Anvil](https://github.com/foundry-rs/foundry/tree/master/crates/anvil) — Foundry's local node.
 - [Hardhat Network Helpers](https://github.com/NomicFoundation/hardhat/tree/main/packages/hardhat-network-helpers) — Test utilities for Hardhat.
+- [oksolc](https://github.com/okcontract/oksolc) — Zig implementation of the Solidity compiler.
 
 ## Audit & Security
 
