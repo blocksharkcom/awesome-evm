@@ -259,6 +259,7 @@ If you're building on EVM and need a custom integration, a security review, a be
 - [Compound Governor Bravo](https://github.com/compound-finance/compound-protocol) — The classic Bravo governance contracts.
 - [Safe Governance](https://github.com/safe-global/safe-modules/tree/main/modules/4337) — Multisig + module-based governance.
 - [Hats Protocol](https://github.com/Hats-Protocol/hats-protocol) — Programmable roles for DAOs.
+- [Chainwall](https://github.com/okcontract/chainwall) — Integrated enforcement system for privileged onchain operations across treasuries, stablecoins, tokenized assets and vaults.
 
 ## Developer Tooling
 
